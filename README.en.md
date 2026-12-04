@@ -60,7 +60,7 @@
 | Q7 | [3](間違えた問題_Day3.md) | Safe speed and stopping distance | Can you go up to 80 km/h when overtaking? | ❌ False (never exceed the legal limit) |
 | Q8 | [3](間違えた問題_Day3.md) | Places vehicles may not drive | Is crossing tram tracks also prohibited? | ❌ False (crossing is allowed) |
 | Q9 | [3](間違えた問題_Day3.md) | Places vehicles may not drive | Can you drive through a safety zone if no pedestrians are there? | ❌ False (prohibited regardless) |
-| Q10 | [4](間違えた問題_Day4.md) | Driving through intersections 2 | Can light vehicles turn right on green? | ❌ False (two-stage right turn required) |
+| Q10 | [4](間違えた問題_Day4.md) | Driving through intersections 2 | Can light road vehicles (bicycles, etc.) turn right on green? | ❌ False (two-stage right turn required) |
 | Q11 | [4](間違えた問題_Day4.md) | Driving through intersections 2 | Move toward the center of the road when turning right? | ⭕ True (right edge on one-way roads) |
 | Q12 | [5](間違えた問題_Day5.md) | Passing on slopes and near obstacles | Does the car on the cliff side stop and give way? | ⭕ True (risk of falling) |
 | Q13 | [5](間違えた問題_Day5.md) | Overtaking vs. passing | Is moving ahead without changing lanes "overtaking"? | ❌ False (that's passing) |
