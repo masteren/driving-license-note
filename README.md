@@ -1,6 +1,10 @@
 <h1 align="center">🚗 運転免許　学科試験ノート</h1>
 
 <p align="center">
+  <b>日本語</b> | <a href="README.en.md">English</a> | <a href="README.zh-CN.md">中文</a>
+</p>
+
+<p align="center">
   教習所の合宿で間違えた学科問題を、カテゴリ・解説・図解つきで記録した学習ノートです。<br>
   本免許学科試験（府中）に向けた総復習用にまとめ直し、2026年10月に合格しました。
 </p>
